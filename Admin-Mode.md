@@ -8,3 +8,4 @@ Once logged in the bottom bar turns red to indicate that you're now in Admin Mod
 You click the logon/logoff button again to go back to user mode.
 ![image](https://github.com/DMXCore/DmxCore100/assets/407941/aec31e58-7f08-42d5-ab23-39699a0cc3fa)
 
+Admin Mode gives you access to change output settings, general settings, schedules, etc.
