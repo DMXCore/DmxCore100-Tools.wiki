@@ -1,3 +1,3 @@
 Welcome to the DMX Core 100 wiki!
 
-[Link to Windows demo version](https://github.com/DMXCore/DmxCore100/releases)
+[Windows Demo Version](https://github.com/DMXCore/DmxCore100/wiki/Windows-Demo-Version)
