@@ -6,7 +6,7 @@ Output built-in patterns to test the output configuration without having to crea
 ### Cues
 Play back stored cues (shows).
 
-### Presets
+### [Presets](https://github.com/DMXCore/DmxCore100/wiki/Presets)
 Static output of captured snapshots of DMX data.
 
 ### Settings
