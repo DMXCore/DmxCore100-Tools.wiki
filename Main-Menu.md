@@ -3,23 +3,23 @@
 ### [Patterns](Patterns)
 Output built-in patterns to test the output configuration without having to create presets/cues.
 
-### Cues
+### [Cues](Cues)
 Play back stored cues (shows).
 
 ### [Presets](Presets)
 Static output of captured snapshots of DMX data.
 
-### Settings
+### [Settings](Settings)
 Change host and output configuration settings like time zone, output protocol and more.
 
-### Output Config
+### [Output Config](Output Config)
 Configure output settings like universe id, count and type of output.
 
-### Schedules
+### [Schedules](Schedules)
 Set up recurring schedules for when different outputs should be activated.
 
-### Utilities
-Tools like recording snapshots and cues.
+### [Utilities](Utilities)
+Tools like [recording snapshots and cues](Recording).
 
 ### About
 Display system information.
