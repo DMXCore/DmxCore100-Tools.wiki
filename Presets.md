@@ -1,6 +1,6 @@
 ![image](https://github.com/DMXCore/DmxCore100/assets/407941/c91d7ffb-b6b1-46f3-bc31-5f83bbbf8867)
 
-All presets stores on the DMX Core 100 will be listed here. You can simply tap one to activate it. If a cue is playing then it will be stopped when a preset is selected. See [this page](https://github.com/DMXCore/DmxCore100/wiki/Blackout-and-Stop) for details about blackout and stop.
+All presets stores on the DMX Core 100 will be listed here. You can simply tap one to activate it. If a cue is playing then it will be stopped when a preset is selected. See [this page](Blackout-and-Stop) for details about blackout and stop.
 
 A preset with a single universe will be outputted to all configured universes when selected. A multi-universe preset will only output to the number of universes that are stored in the preset.
 
