@@ -12,7 +12,7 @@ Static output of captured snapshots of DMX data.
 ### [Settings](Settings)
 Change host and output configuration settings like time zone, output protocol and more.
 
-### [Output Config](Output Config)
+### [Output Config](Output-Config)
 Configure output settings like universe id, count and type of output.
 
 ### [Schedules](Schedules)
