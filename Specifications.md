@@ -1,0 +1,6 @@
+* Internal storage: 16 GB of which about 15 GB is available for cues/presets
+* Power usage: Max 8 W
+* Screen size: 4.3"
+* Interface: touch screen or rotary knob/encoder with push button
+* Power options: Power over Ethernet or 8-28 VDC via connector
+* Bezel color: Black (3D printed, STL files are available)
