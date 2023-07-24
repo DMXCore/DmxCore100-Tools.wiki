@@ -4,3 +4,4 @@
 * Interface: touch screen or rotary knob/encoder with push button
 * Power options: Power over Ethernet or 8-28 VDC via connector
 * Bezel color: Black (3D printed, STL files are available)
+* Universes: Up to 40 universes at 40 Hz
