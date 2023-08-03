@@ -5,3 +5,4 @@
 * Power options: Power over Ethernet or 8-28 VDC via connector
 * Bezel color: Black (3D printed, STL files are available)
 * Universes: Up to 40 universes at 40 Hz
+* Supports USB DMX output via Enttec Pro/DMXking USB device (up to 4 universes)
