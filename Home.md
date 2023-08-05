@@ -9,6 +9,10 @@ From here you can see the current status and go to the [main menu](https://githu
 
 [Specifications](Specifications)
 
+[Installation](Installation)
+
 [FAQ](FAQ)
+
+[Warranty](Warranty)
 
 [Windows Demo Version](Windows-Demo-Version)
