@@ -16,7 +16,7 @@ From here you can see the current status and go to the [main menu](https://githu
 
 [FAQ](FAQ)
 
-[OSC Control](OSC-‐-Open-Sound-Control)
+[OSC Control](/DMXCore/DmxCore100/wiki/OSC-‐-Open-Sound-Control)
 
 [Warranty](Warranty)
 
