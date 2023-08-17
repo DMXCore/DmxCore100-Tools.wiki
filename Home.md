@@ -16,6 +16,8 @@ From here you can see the current status and go to the [main menu](https://githu
 
 [FAQ](FAQ)
 
+[OSC Control](OSC)
+
 [Warranty](Warranty)
 
 [Windows Demo Version](Windows-Demo-Version)
