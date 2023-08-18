@@ -2,7 +2,7 @@
 * Power usage: Max 8 W
 * Screen size: 4.3"
 * Interface: touch screen or rotary knob/encoder with push button
-* Power options: Power over Ethernet or 8-28 VDC via connector
+* Power options: Power over Ethernet or 8-28 VDC via connector (max 0.5A at 12VDC)
 * Bezel color: Black (3D printed, STL files are available)
 * Universes: Up to 40 universes at 40 Hz
 * Supports USB DMX output via Enttec Pro/DMXking USB device (up to 4 universes)
