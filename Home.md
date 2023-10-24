@@ -10,6 +10,8 @@ From here you can see the current status and go to the [main menu](https://githu
 # Links
 [Purchase information](https://dmxprosales.com/products/dmx-core-100-wall-controller)
 
+[Support (discussions and chat)](https://matrix.to/#/#dmxcore100:gitter.im)
+
 [Specifications](Specifications)
 
 [Installation](Installation)
